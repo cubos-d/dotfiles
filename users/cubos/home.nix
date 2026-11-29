@@ -87,6 +87,7 @@
     yt-dlp
     clementine
     nmap
+    stellarium
   ];
   
 }
