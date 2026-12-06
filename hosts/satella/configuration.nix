@@ -38,6 +38,7 @@
   hardware.firmware = [ pkgs.linux-firmware ];
   # Set your time zone.
   time.timeZone = "America/Bogota";
+  programs.kdeconnect.enable = true;
 
   # Configure network proxy if necessary
   # networking.proxy.default = "http://user:password@proxy:port/";
@@ -71,7 +72,7 @@
   # Define a user account. Don't forget to set a password with ‘passwd’.
   users.users.cubos = {
     isNormalUser = true;
-    extraGroups = [ "wheel" "dialout" "networkmanager" "video" "render" "ollama" "kvm" "qemu" "libvirtd"];
+    extraGroups = [ "wheel" "dialout" "networkmanager" "video" "render" "ollama" "kvm" "qemu" "libvirtd" "fuse" ];
     home = "/home/cubos";
   };
 
