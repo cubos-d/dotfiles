@@ -63,7 +63,6 @@
     candy-icons
     sweet-folders
     papers
-    evince
     libreoffice-stable
     hunspellDicts.es_MX
     hunspellDicts.es_CO
