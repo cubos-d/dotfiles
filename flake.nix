@@ -15,6 +15,7 @@
       inputs.nixpkgs.follows = "nixpkgs";
     };
     nix-cachyos-kernel.url = "github:xddxdd/nix-cachyos-kernel/release";
+    luciole.url = "github:noctalia-dev/luciole";
   };
 
   outputs = { self, nixpkgs, home-manager, nix-cachyos-kernel, ... }@inputs: {

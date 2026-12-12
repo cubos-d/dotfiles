@@ -31,7 +31,7 @@ hl.monitor({
 
 -- Set programs that you use
 local terminal    = "wezterm"
-local fileManager = "nautilus --new-window"
+local fileManager = "luciole"
 local menu        = "wofi --show drun"
 local gui_text_editor = "code"
 

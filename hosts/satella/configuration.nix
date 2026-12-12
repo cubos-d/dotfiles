@@ -16,7 +16,6 @@
       ./printers.nix
       ./steam.nix
       ./virtualization.nix
-      ./filemanager.nix
       ./grub.nix
     ];
 
@@ -65,6 +64,7 @@
     enable = true;
     pulse.enable = true;
   };
+  services.gvfs.enable = true;
 
   # Enable touchpad support (enabled default in most desktopManager).
   # services.libinput.enable = true;
@@ -107,14 +107,17 @@
     substituters = [
       "https://hyprland.cachix.org"
       "https://cache.lantian.pub/lantian"
+      "https://noctalia.cachix.org"
     ];
     trusted-substituters = [
       "https://hyprland.cachix.org"
       "https://cache.lantian.pub/lantian"
+      "https://noctalia.cachix.org"
     ];
     trusted-public-keys = [
       "hyprland.cachix.org-1:a7pgxzMz7+chwVL3/pzj6jIBMioiJM7ypFP8PwtkuGc="
       "lantian:WVGO7vsRMSEN+h7Lp7kv6SAmrkEXgUGbbXm7jMDjBuQ="
+      "noctalia.cachix.org-1:pCOR47nnMEo5thcxNDtzWpOxNFQsBRglJzxWPp3dkU4="
     ];
     trusted-users = ["root" "@wheel"];
   };

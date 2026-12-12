@@ -21,7 +21,7 @@
     ./homedots/gtk.nix
     ./homedots/dot_links.nix
     ./homedots/homefiles.nix
-    ./nautilus/nautilus.nix
+    ./filemanager/filemanager.nix
     ./sec/gnupass.nix
     ./nvim/nvf.nix
     ./nvim/dev_start.nix
