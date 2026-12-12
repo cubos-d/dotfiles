@@ -84,7 +84,8 @@
     #pkgs-unstable.opencode PROHIBITED UNTIL CONTAINERIZED
     video-downloader
     yt-dlp
-    clementine
+    euphonica
+    mpd
     nmap
     stellarium
     qrencode
