@@ -58,7 +58,7 @@
     discord
     nwg-look
     nwg-displays
-    eom
+    gthumb
     vlc
     candy-icons
     sweet-folders
