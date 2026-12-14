@@ -68,7 +68,7 @@
     hunspellDicts.es_CO
     hunspellDicts.es_ES
     hunspellDicts.en_US
-    #gscan2pdf
+    simple-scan
     remmina
     grim
     swappy
