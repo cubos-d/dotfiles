@@ -92,6 +92,7 @@
     sshfs
     scrcpy
     android-tools
+    glib
   ];
   
 }
