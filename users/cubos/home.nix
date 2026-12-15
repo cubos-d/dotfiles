@@ -95,6 +95,7 @@
     glib
     ffmpeg
     psmisc
+    packet
   ];
   
 }
