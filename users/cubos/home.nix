@@ -90,6 +90,8 @@
     stellarium
     qrencode
     sshfs
+    scrcpy
+    android-tools
   ];
   
 }
