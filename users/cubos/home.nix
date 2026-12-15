@@ -93,6 +93,8 @@
     scrcpy
     android-tools
     glib
+    ffmpeg
+    psmisc
   ];
   
 }
