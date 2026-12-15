@@ -17,7 +17,7 @@
       ./steam.nix
       ./virtualization.nix
       ./grub.nix
-      ./video-loopback.nix
+      #./video-loopback.nix
     ];
 
   console.keyMap = "la-latin1";
