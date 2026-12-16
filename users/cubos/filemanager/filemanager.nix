@@ -1,4 +1,4 @@
-{ inputs, ... }:
+{ inputs, pkgs, ... }:
 
 {
     imports = [ inputs.luciole.homeModules.default ];
@@ -12,5 +12,17 @@
           show_hidden = false;
         };
       };
+    };
+    xdg.dataFile."luciole/scripts/send-kdeconnect" = {
+      executable = true;
+      source = pkgs.lib.getExe (pkgs.writeShellApplication {
+        name = "send-kdeconnect";
+        runtimeInputs = [ pkgs.kdePackages.kdeconnect-kde ];
+        text = ''
+          for item in "$@"; do
+            kdeconnect-cli -n "TCL 605" --share "$item"
+          done
+        '';
+      });
     };
 }
