@@ -1,8 +1,15 @@
-{ pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
+let
+  pkgs-stable = import inputs.nixpkgs-stable {
+    system = pkgs.stdenv.hostPlatform.system;
+    config.allowUnfree = true;
+  };
+in
 {
   programs.vscode = {
     enable = true;
+    package = pkgs-stable.vscode;
     profiles = {
       default = {
         extensions = with pkgs.vscode-extensions; [
