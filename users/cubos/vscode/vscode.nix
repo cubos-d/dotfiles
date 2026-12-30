@@ -12,7 +12,7 @@ in
     package = pkgs-stable.vscode;
     profiles = {
       default = {
-        extensions = with pkgs.vscode-extensions; [
+        extensions = with pkgs-stable.vscode-extensions; [
           jnoortheen.nix-ide
           ms-vscode.cmake-tools
           ms-python.python
