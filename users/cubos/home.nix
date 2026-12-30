@@ -22,6 +22,7 @@
     ./homedots/dot_links.nix
     ./homedots/homefiles.nix
     ./filemanager/filemanager.nix
+    ./noctalia/noctalia.nix
     ./sec/gnupass.nix
     ./nvim/nvf.nix
     ./nvim/dev_start.nix
@@ -78,7 +79,6 @@
     zip
     unzip
     _7zz
-    noctalia
     pluma
     planify
     #pkgs-unstable.opencode PROHIBITED UNTIL CONTAINERIZED
